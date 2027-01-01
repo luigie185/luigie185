@@ -5,7 +5,7 @@
 <h1 align="center">Hey 👋 I'm Lowe</h1>
 
 <p align="center">
-  <b>Luigie Posod</b> · Software Engineer at <a href="https://www.swiftlyph.online/about">Swiftlyph</a> · Philippines<br />
+  <b>Luigie Posod</b> · Software Engineer at <a href="https://www.swiftlyph.online/about">Swiftlyph</a><br />
   I build full-stack web apps: inventory and POS systems, health records, storefronts, and the occasional game.
 </p>
 
