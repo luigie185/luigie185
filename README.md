@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://lowe-portfolio.vercel.app"><img src="assets/banner.png" width="100%" alt="Luigie's Forest Sanctuary, a forest portfolio adventure. Click to visit." /></a>
+  <a href="https://lowe-portfolio.vercel.app"><img src="assets/banner.svg" width="100%" alt="Luigie's Forest Sanctuary, a forest portfolio adventure. Click to visit." /></a>
 </p>
 
 <h1 align="center">Hey 👋 I'm Lowe</h1>
@@ -18,39 +18,6 @@
 <p align="center">
   <sub>My portfolio is a small adventure with seasons, hidden acorns, and a forest spirit to talk to. Short on time? The recruiter view has just the facts.</sub>
 </p>
-
-## Featured projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://tomas.swiftlyapps.tech/"><img src="assets/tomas-bake-storefronts.webp" width="100%" alt="Tomas Bake: five branded storefronts on one inventory" /></a>
-      <h3><a href="https://tomas.swiftlyapps.tech/">Tomas Bake</a></h3>
-      <p>Inventory, POS, and five branded storefronts for a baking supply business. I built the receipt printing, multi-branch logins, product discounts, and the Baking Avenue storefront.</p>
-      <p><sub><b>Laravel · React · Inertia.js · TypeScript · PostgreSQL</b></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://chis-v2-demo.vercel.app/"><img src="assets/rhu-initao.webp" width="100%" alt="RHU Initao Health System landing page" /></a>
-      <h3><a href="https://chis-v2-demo.vercel.app/">RHU Initao Health System</a></h3>
-      <p>Patient records, a live doctor queue, and printable prescriptions for a rural health unit, rebuilt from my capstone. The demo uses invented data. <a href="https://github.com/luigie185/CHIS">View the code</a></p>
-      <p><sub><b>Next.js · React · TypeScript · Supabase · Playwright</b></sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://siglo-adventure.vercel.app/"><img src="assets/siglo-adventures.webp" width="100%" alt="Siglo Adventures pixel-art logo" /></a>
-      <h3><a href="https://siglo-adventure.vercel.app/">Siglo Adventures</a></h3>
-      <p>A pixel-art action RPG that runs in the browser. Clear gates and fight world bosses in co-op for up to four players.</p>
-      <p><sub><b>Phaser 3 · Colyseus · Supabase · Vite</b></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://pmnaclothing.vercel.app/"><img src="assets/pmna-clothing.webp" width="100%" alt="PMNA Clothing homepage with its tree emblem" /></a>
-      <h3><a href="https://pmnaclothing.vercel.app/">PMNA Clothing</a></h3>
-      <p>A website for a streetwear brand whose pieces are designed by local artists, with orders handled through Facebook.</p>
-      <p><sub><b>Astro · JavaScript · CSS</b></sub></p>
-    </td>
-  </tr>
-</table>
 
 ## Tech I work with
 
